@@ -1,0 +1,22 @@
+[
+  {
+    "id": "nigiri-salmon",
+    "name": "Nigiri Salmon",
+    "image": "./img/sushi01.png"
+  },
+  {
+    "id": "nigiri-egg",
+    "name": "Nigiri Egg", 
+    "image": "./img/sushi02.png"
+  },
+  {
+    "id": "california-roll",
+    "name": "California Roll",
+    "image": "./img/sushi03.png"
+  },
+  {
+    "id": "sashimi",
+    "name": "Sashimi",
+    "image": "./img/sushi04.png"
+  }
+]

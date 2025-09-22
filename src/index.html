@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600&family=Noto+Sans+JP:wght@700&display=swap" rel="stylesheet">
+    <title>Sushi Rock</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <nav>
+        <div>
+            <span><img src="./img/logo.png" alt="" height="50px"></span>
+            <p id="title">SUSHI ROCK<span id ="titleJP"> 寿司ロック</span></p>
+        </div>
+    </nav>
+    <section>
+        <div id="container">
+            <h2>Pick your sushi</h2>
+            <div id="menu">
+                <!-- Menu is generated dynamically from sushi-data.json -->
+            </div>
+            <div id="shoppingCartContainer">
+                <div id="shoppingCartImg"><img src="./img/shop.png" alt="Shopping Cart" width="75px"></div>
+                <div id="shoppingCart"></div>
+                <button id="clearCartBtn">✕ Clear</button>
+            </div>
+            <div id="cartWarning">
+                Maximum items reached! Remove items to add more.
+            </div>
+        </div>
+    </section>
+    <footer></footer>
+</body>
+</html>
